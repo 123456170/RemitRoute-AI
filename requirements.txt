@@ -1,0 +1,4 @@
+# RemitRoute AI — single-file Streamlit demo (100% simulation, no API keys)
+# Install:  pip install -r requirements.txt
+# Run:      streamlit run app.py
+streamlit
